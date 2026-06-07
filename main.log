@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.5.30)  7 JUN 2026 11:40
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.5.30)  7 JUN 2026 12:14
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -941,11 +941,35 @@ LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
 
 {c:/texlive/2023/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2023/
 texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf.enc}]) (./carattere.tex [2] [3]) (.
-/conclusione.tex)
-(./main.bbl
+/interazione.tex
+LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
+(Font)              scaled to size 10.0pt on input line 5.
+
+
+Package natbib Warning: Citation `womak:genetica-comportamentale-del-cane' on p
+age 4 undefined on input line 5.
+
+
+Package natbib Warning: Citation `womak:aggressitiva-Lorenza' on page 4 undefin
+ed on input line 5.
+
+
+Package natbib Warning: Citation `womak:cane-da-igp' on page 4 undefined on inp
+ut line 9.
+
+[4]
+
+Package natbib Warning: Citation `womak:regolamento-igp' on page 5 undefined on
+ input line 13.
+
+) (./conclusione.tex) (./main.bbl
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
 (Font)              scaled to size 9.0pt on input line 1.
-) [4] (./main.aux)
+ [5])
+
+Package natbib Warning: There were undefined citations.
+
+[6] (./main.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2020/03/25>
@@ -957,23 +981,23 @@ Package rerunfilecheck Warning: File `main.out' has changed.
 (rerunfilecheck)                or use package `bookmark'.
 
 Package rerunfilecheck Info: Checksums for `main.out':
-(rerunfilecheck)             Before: EDF8732164D8436B6BDDF753B85C0F05;201
-(rerunfilecheck)             After:  5554C59CAFC65BBAEB03F4989BE469D3;601.
+(rerunfilecheck)             Before: 5554C59CAFC65BBAEB03F4989BE469D3;601
+(rerunfilecheck)             After:  201C6DF76E88BE0CA72F379EC1BB692A;1147.
  ) 
 Here is how much of TeX's memory you used:
- 23706 strings out of 473993
- 433432 string characters out of 5745069
+ 23745 strings out of 473993
+ 434144 string characters out of 5745069
  1936907 words of memory out of 5000000
- 45807 multiletter control sequences out of 15000+600000
- 579626 words of font info for 82 fonts, out of 8000000 for 9000
+ 45816 multiletter control sequences out of 15000+600000
+ 583582 words of font info for 95 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 95i,6n,131p,1001b,931s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 95i,6n,131p,1001b,1097s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2023/texmf-dist/fonts/type1/public/newtx/ztmb.pfb><c:/texlive/202
 3/texmf-dist/fonts/type1/public/newtx/ztmr.pfb>
-Output written on main.pdf (4 pages, 89184 bytes).
+Output written on main.pdf (6 pages, 94762 bytes).
 PDF statistics:
- 61 PDF objects out of 1000 (max. 8388607)
- 50 compressed objects within 1 object stream
- 19 named destinations out of 1000 (max. 500000)
- 12305 words of extra memory for PDF output out of 14400 (max. 10000000)
+ 76 PDF objects out of 1000 (max. 8388607)
+ 63 compressed objects within 1 object stream
+ 22 named destinations out of 1000 (max. 500000)
+ 14369 words of extra memory for PDF output out of 14400 (max. 10000000)
 
