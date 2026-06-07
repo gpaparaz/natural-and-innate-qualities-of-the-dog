@@ -1,52 +1,51 @@
 This is BibTeX, Version 0.99d (TeX Live 2024)
 Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: main.aux
-The style file: new-aiaa.bst
+The style file: plain.bst
 Database file #1: sample.bib
-Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
-Warning--empty journal in womak:genetica-comportamentale-cane
-Warning--empty journal in womak:aggressivita-lorenz
-Warning--empty journal in womak:cane-da-igp
-Warning--empty journal in womak:regolamento-igp
+Warning--empty publisher in womak:genetica-comportamentale-cane
+Warning--empty institution in womak:regolamento-igp
+Warning--empty publisher in womak:aggressivita-lorenz
+Warning--empty publisher in womak:cane-da-igp
 You've used 4 entries,
-            3319 wiz_defined-function locations,
-            694 strings with 5762 characters,
-and the built_in function-call counts, 1539 in all, are:
-= -- 105
-> -- 35
-< -- 4
-+ -- 20
-- -- 11
-* -- 103
-:= -- 245
-add.period$ -- 8
+            2118 wiz_defined-function locations,
+            513 strings with 4335 characters,
+and the built_in function-call counts, 903 in all, are:
+= -- 77
+> -- 34
+< -- 0
++ -- 15
+- -- 10
+* -- 45
+:= -- 165
+add.period$ -- 12
 call.type$ -- 4
-change.case$ -- 16
-chr.to.int$ -- 5
+change.case$ -- 15
+chr.to.int$ -- 0
 cite$ -- 8
-duplicate$ -- 144
-empty$ -- 138
-format.name$ -- 18
-if$ -- 289
-int.to.chr$ -- 1
-int.to.str$ -- 5
-missing$ -- 25
-newline$ -- 22
-num.names$ -- 12
-pop$ -- 79
+duplicate$ -- 44
+empty$ -- 82
+format.name$ -- 10
+if$ -- 181
+int.to.chr$ -- 0
+int.to.str$ -- 4
+missing$ -- 6
+newline$ -- 23
+num.names$ -- 8
+pop$ -- 32
 preamble$ -- 1
-purify$ -- 16
+purify$ -- 13
 quote$ -- 0
-skip$ -- 49
+skip$ -- 24
 stack$ -- 0
-substring$ -- 50
-swap$ -- 45
+substring$ -- 21
+swap$ -- 3
 text.length$ -- 0
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 24
+type$ -- 10
 warning$ -- 4
 while$ -- 8
-width$ -- 0
-write$ -- 45
+width$ -- 5
+write$ -- 39
 (There were 4 warnings)

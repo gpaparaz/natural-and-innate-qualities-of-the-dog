@@ -1,24 +1,23 @@
-\begin{thebibliography}{4}
-\newcommand{\enquote}[1]{``#1''}
-\providecommand{\natexlab}[1]{#1}
-\providecommand{\url}[1]{\texttt{#1}}
-\providecommand{\urlprefix}{URL }
-\expandafter\ifx\csname urlstyle\endcsname\relax
-  \providecommand{\doi}[1]{\discretionary{}{}{}https://doi.org/#1}\else
-  \providecommand{\doi}[1]{\discretionary{}{}{}\urlstyle{rm}\url{https://doi.org/#1}}\fi
+\begin{thebibliography}{1}
 
-\bibitem[{Fuller and Scott(1965)}]{womak:genetica-comportamentale-cane}
-Fuller, J.~L., and Scott, J.~P., \enquote{The Genetics and the Social Behavior
-  of the Dog,} 1965.
+\bibitem{womak:genetica-comportamentale-cane}
+John~L. Fuller and John~Paul Scott.
+\newblock {\em The Genetics and the Social Behavior of the Dog}.
+\newblock 1965.
 
-\bibitem[{Lorenz(1963)}]{womak:aggressivita-lorenz}
-Lorenz, K., \enquote{On Aggression,} 1963.
+\bibitem{womak:regolamento-igp}
+FCI F\'ed\'eration~Cynologique Internationale.
+\newblock Fci international utility dog (igp) trial regulations.
+\newblock Technical report, 2025.
 
-\bibitem[{Raiser(1979)}]{womak:cane-da-igp}
-Raiser, H., \enquote{Der Schutzhund,} 1979.
+\bibitem{womak:aggressivita-lorenz}
+Konrad Lorenz.
+\newblock {\em On Aggression}.
+\newblock 1963.
 
-\bibitem[{Internationale(2025)}]{womak:regolamento-igp}
-Internationale, F. F.~C., \enquote{FCI International Utility Dog (IGP) Trial
-  Regulations,} 2025.
+\bibitem{womak:cane-da-igp}
+Helmut Raiser.
+\newblock {\em Der Schutzhund}.
+\newblock 1979.
 
 \end{thebibliography}

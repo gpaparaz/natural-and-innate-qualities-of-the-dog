@@ -1,4 +1,4 @@
-\documentclass[journal ]{new-aiaa} 
+\documentclass{article}
 %\documentclass[conf]{new-aiaa} for conference papers 
 \usepackage[utf8]{inputenc} 
 \usepackage{textcomp} 
@@ -7,10 +7,26 @@
 \usepackage[version=4]{mhchem} 
 \usepackage{siunitx} 
 \usepackage{longtable,tabularx} 
+
+\makeatletter
+
+\renewcommand\section{\@startsection{section}{1}{0pt}%
+  {-2.5ex \@plus -1ex \@minus -.2ex}%
+  {1.5ex \@plus .2ex}%
+  {\normalfont\Large\bfseries\raggedright}}
+
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}%
+  {-2.0ex \@plus -1ex \@minus -.2ex}%
+  {1.0ex \@plus .2ex}%
+  {\normalfont\large\bfseries\raggedright}}
+
+\makeatother
+
 \setlength\LTleft{0pt}
 
 \title{Le doti naturali e innate del cane}
 \author{Giorgia Paparazzo}
+\date{}
 
 
 \begin{document}
@@ -29,7 +45,7 @@
 \input{conclusione}
 
 
-
+\bibliographystyle{plain}
 \bibliography{sample}
 
 \end{document}
