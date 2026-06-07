@@ -1,4 +1,4 @@
-\begin{thebibliography}{10}
+\begin{thebibliography}{4}
 \newcommand{\enquote}[1]{``#1''}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
@@ -7,34 +7,18 @@
   \providecommand{\doi}[1]{\discretionary{}{}{}https://doi.org/#1}\else
   \providecommand{\doi}[1]{\discretionary{}{}{}\urlstyle{rm}\url{https://doi.org/#1}}\fi
 
-\bibitem[{Romo(2025)}]{womak:sit-down-stay}
-Romo, C.~L., \enquote{Sit, down, stay: Is dog training a form of human dominance?} 2025.
+\bibitem[{Fuller and Scott(1965)}]{womak:genetica-comportamentale-cane}
+Fuller, J.~L., and Scott, J.~P., \enquote{The Genetics and the Social Behavior
+  of the Dog,} 1965.
 
-\bibitem[{Bradshaw(2011)}]{womak:dog-sense}
-Bradshaw, J. W.~S., \enquote{Dog Sense: How the New Science of Dog Behavior Can Make You a Better Friend to Your Pet,} 2011.
+\bibitem[{Lorenz(1963)}]{womak:aggressivita-lorenz}
+Lorenz, K., \enquote{On Aggression,} 1963.
 
-\bibitem[{Huber et~al.(2013)Huber, Racca, Scaf, Vir\'anyi, and Range}]{womak:discrimination-human-faces}
-Huber, L., Racca, A., Scaf, B., Vir\'anyi, Z., and Range, F., \enquote{Discrimination of familiar human faces in dogs (Canis familiaris),} 2013.
+\bibitem[{Raiser(1979)}]{womak:cane-da-igp}
+Raiser, H., \enquote{Der Schutzhund,} 1979.
 
-\bibitem[{Moln\'ar et~al.(2013)Moln\'ar, Pongr\'acz, Farag\'o, D\'oka, and Mikl\'osi}]{womak:uditive-discrimination}
-Moln\'ar, C., Pongr\'acz, P., Farag\'o, T., D\'oka, A., and Mikl\'osi, A., \enquote{Dogs discriminate between barks: The effect of context and identity of the caller,} 2013.
-
-\bibitem[{Byosiere et~al.(2017)Byosiere, Feng, Chouinard, Howell, and Bennett}]{womak:relational-concept-learning}
-Byosiere, S.-E., Feng, L.~C., Chouinard, P.~A., Howell, T.~J., and Bennett, P.~C., \enquote{Relational concept learning in domestic dogs: Performance on a two-choice size discrimination task generalises to novel stimuli,} 2017.
-
-\bibitem[{Claudia~Fugazza(2024)}]{womak:shape-and-texture}
-Claudia~Fugazza, S. N. U.~K., Elodie~Jacques, \enquote{Shape and texture biases in dogs’ generalization of trained objects,} 2024.
-
-\bibitem[{Bray(2014)}]{womak:context-inhibitory}
-Bray, M. E. L. . H. B.~A., E.~E., \enquote{Context specificity of inhibitory control in dogs,} 2014.
-
-\bibitem[{Yerkes(1908)}]{womak:legge-yerkes-dodson}
-Yerkes, . D. J.~D., R.~M., \enquote{The relation of strength of stimulus to rapidity of habit-formation,} 1908.
-
-\bibitem[{Bradshaw(1950)}]{womak:defence-dog}
-Bradshaw, J. W.~S., \enquote{In defence of dogs,} 1950.
-
-\bibitem[{Mikl\'osi(2007)}]{womak:dog-behavior}
-Mikl\'osi, A., \enquote{Dog Behaviour, Evolution, and Cognition,} 2007.
+\bibitem[{Internationale(2025)}]{womak:regolamento-igp}
+Internationale, F. F.~C., \enquote{FCI International Utility Dog (IGP) Trial
+  Regulations,} 2025.
 
 \end{thebibliography}

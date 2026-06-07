@@ -4,85 +4,49 @@ The top-level auxiliary file: main.aux
 The style file: new-aiaa.bst
 Database file #1: sample.bib
 Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
-Too many commas in name 1 of "Claudia Fugazza, Elodie Jacques, Silvia Nostri, Una Kranzelic" for entry womak:shape-and-texture
-while executing---line 1578 of file new-aiaa.bst
-Too many commas in name 1 of "Bray, E. E., MacLean, E. L., & Hare, B. A." for entry womak:context-inhibitory
-while executing---line 1578 of file new-aiaa.bst
-Too many commas in name 1 of "Bray, E. E., MacLean, E. L., & Hare, B. A." for entry womak:context-inhibitory
-while executing---line 1578 of file new-aiaa.bst
-Too many commas in name 1 of "Bray, E. E., MacLean, E. L., & Hare, B. A." for entry womak:context-inhibitory
-while executing---line 1578 of file new-aiaa.bst
-Too many commas in name 1 of "Yerkes, R. M., & Dodson, J. D." for entry womak:legge-yerkes-dodson
-while executing---line 1578 of file new-aiaa.bst
-Warning--empty journal in womak:sit-down-stay
-Warning--empty journal in womak:dog-sense
-Warning--empty journal in womak:discrimination-human-faces
-Warning--empty journal in womak:uditive-discrimination
-Warning--empty journal in womak:relational-concept-learning
-Too many commas in name 1 of "Claudia Fugazza, Elodie Jacques, Silvia Nostri, Una Kranzelic" for entry womak:shape-and-texture
-while executing---line 1670 of file new-aiaa.bst
-Too many commas in name 1 of "Claudia Fugazza, Elodie Jacques, Silvia Nostri, Una Kranzelic" for entry womak:shape-and-texture
-while executing---line 1670 of file new-aiaa.bst
-Warning--empty journal in womak:shape-and-texture
-Too many commas in name 1 of "Bray, E. E., MacLean, E. L., & Hare, B. A." for entry womak:context-inhibitory
-while executing---line 1670 of file new-aiaa.bst
-Too many commas in name 1 of "Bray, E. E., MacLean, E. L., & Hare, B. A." for entry womak:context-inhibitory
-while executing---line 1670 of file new-aiaa.bst
-Too many commas in name 1 of "Bray, E. E., MacLean, E. L., & Hare, B. A." for entry womak:context-inhibitory
-while executing---line 1670 of file new-aiaa.bst
-Too many commas in name 1 of "Bray, E. E., MacLean, E. L., & Hare, B. A." for entry womak:context-inhibitory
-while executing---line 1670 of file new-aiaa.bst
-Too many commas in name 1 of "Bray, E. E., MacLean, E. L., & Hare, B. A." for entry womak:context-inhibitory
-while executing---line 1670 of file new-aiaa.bst
-Too many commas in name 1 of "Bray, E. E., MacLean, E. L., & Hare, B. A." for entry womak:context-inhibitory
-while executing---line 1670 of file new-aiaa.bst
-Warning--empty journal in womak:context-inhibitory
-Too many commas in name 1 of "Yerkes, R. M., & Dodson, J. D." for entry womak:legge-yerkes-dodson
-while executing---line 1670 of file new-aiaa.bst
-Too many commas in name 1 of "Yerkes, R. M., & Dodson, J. D." for entry womak:legge-yerkes-dodson
-while executing---line 1670 of file new-aiaa.bst
-Warning--empty journal in womak:legge-yerkes-dodson
-Warning--empty journal in womak:defence-dog
-Warning--empty journal in womak:dog-behavior
-You've used 10 entries,
+Warning--empty journal in womak:genetica-comportamentale-cane
+Warning--empty journal in womak:aggressivita-lorenz
+Warning--empty journal in womak:cane-da-igp
+Warning--empty journal in womak:regolamento-igp
+You've used 4 entries,
             3319 wiz_defined-function locations,
-            716 strings with 6832 characters,
-and the built_in function-call counts, 4106 in all, are:
-= -- 262
-> -- 145
-< -- 7
-+ -- 66
-- -- 45
-* -- 297
-:= -- 653
-add.period$ -- 20
-call.type$ -- 10
-change.case$ -- 40
-chr.to.int$ -- 11
-cite$ -- 20
-duplicate$ -- 380
-empty$ -- 353
-format.name$ -- 60
-if$ -- 775
+            694 strings with 5762 characters,
+and the built_in function-call counts, 1539 in all, are:
+= -- 105
+> -- 35
+< -- 4
++ -- 20
+- -- 11
+* -- 103
+:= -- 245
+add.period$ -- 8
+call.type$ -- 4
+change.case$ -- 16
+chr.to.int$ -- 5
+cite$ -- 8
+duplicate$ -- 144
+empty$ -- 138
+format.name$ -- 18
+if$ -- 289
 int.to.chr$ -- 1
-int.to.str$ -- 11
-missing$ -- 72
-newline$ -- 40
-num.names$ -- 30
-pop$ -- 208
+int.to.str$ -- 5
+missing$ -- 25
+newline$ -- 22
+num.names$ -- 12
+pop$ -- 79
 preamble$ -- 1
-purify$ -- 40
+purify$ -- 16
 quote$ -- 0
-skip$ -- 118
+skip$ -- 49
 stack$ -- 0
-substring$ -- 122
-swap$ -- 130
+substring$ -- 50
+swap$ -- 45
 text.length$ -- 0
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 60
-warning$ -- 10
-while$ -- 20
+type$ -- 24
+warning$ -- 4
+while$ -- 8
 width$ -- 0
-write$ -- 99
-(There were 15 error messages)
+write$ -- 45
+(There were 4 warnings)
